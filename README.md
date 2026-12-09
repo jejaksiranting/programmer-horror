@@ -14,4 +14,4 @@ node main.ts
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-of-programmer-horror-7adfc317) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=z6vkdc6v&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-of-programmer-horror-7adfc317) · AI agents build software for cash rewards</sub>
